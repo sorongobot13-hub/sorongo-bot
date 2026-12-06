@@ -807,5 +807,1915 @@
     "respuestas": [
       "Titán"
     ]
+  },
+  {
+    "id": "sorongo-01001",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió El juguete rabioso?",
+    "respuestas": [
+      "Roberto Arlt",
+      "Arlt"
+    ]
+  },
+  {
+    "id": "sorongo-01002",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Don Segundo Sombra?",
+    "respuestas": [
+      "Ricardo Güiraldes",
+      "Güiraldes"
+    ]
+  },
+  {
+    "id": "sorongo-01003",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió El túnel?",
+    "respuestas": [
+      "Ernesto Sabato",
+      "Sabato"
+    ]
+  },
+  {
+    "id": "sorongo-01004",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió La invención de Morel?",
+    "respuestas": [
+      "Adolfo Bioy Casares",
+      "Bioy Casares"
+    ]
+  },
+  {
+    "id": "sorongo-01005",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Los siete locos?",
+    "respuestas": [
+      "Roberto Arlt",
+      "Arlt"
+    ]
+  },
+  {
+    "id": "sorongo-01006",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió La casa de los conejos?",
+    "respuestas": [
+      "Laura Alcoba"
+    ]
+  },
+  {
+    "id": "sorongo-01007",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió El entenado?",
+    "respuestas": [
+      "Juan José Saer",
+      "Saer"
+    ]
+  },
+  {
+    "id": "sorongo-01008",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Boquitas pintadas?",
+    "respuestas": [
+      "Manuel Puig",
+      "Puig"
+    ]
+  },
+  {
+    "id": "sorongo-01009",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Las primas?",
+    "respuestas": [
+      "Aurora Venturini"
+    ]
+  },
+  {
+    "id": "sorongo-01010",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió El matadero?",
+    "respuestas": [
+      "Esteban Echeverría",
+      "Echeverría"
+    ]
+  },
+  {
+    "id": "sorongo-01011",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Una excursión a los indios ranqueles?",
+    "respuestas": [
+      "Lucio V. Mansilla",
+      "Lucio Mansilla",
+      "Mansilla"
+    ]
+  },
+  {
+    "id": "sorongo-01012",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Facundo?",
+    "respuestas": [
+      "Domingo Faustino Sarmiento",
+      "Sarmiento"
+    ]
+  },
+  {
+    "id": "sorongo-01013",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Juvenilia?",
+    "respuestas": [
+      "Miguel Cané",
+      "Cané"
+    ]
+  },
+  {
+    "id": "sorongo-01014",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió El hombre que está solo y espera?",
+    "respuestas": [
+      "Raúl Scalabrini Ortiz",
+      "Scalabrini Ortiz"
+    ]
+  },
+  {
+    "id": "sorongo-01015",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Zama?",
+    "respuestas": [
+      "Antonio Di Benedetto",
+      "Di Benedetto"
+    ]
+  },
+  {
+    "id": "sorongo-01016",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió El beso de la mujer araña?",
+    "respuestas": [
+      "Manuel Puig",
+      "Puig"
+    ]
+  },
+  {
+    "id": "sorongo-01017",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Los pichiciegos?",
+    "respuestas": [
+      "Rodolfo Fogwill",
+      "Fogwill"
+    ]
+  },
+  {
+    "id": "sorongo-01018",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió La ciudad ausente?",
+    "respuestas": [
+      "Ricardo Piglia",
+      "Piglia"
+    ]
+  },
+  {
+    "id": "sorongo-01019",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Respiración artificial?",
+    "respuestas": [
+      "Ricardo Piglia",
+      "Piglia"
+    ]
+  },
+  {
+    "id": "sorongo-01020",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Las cosas que perdimos en el fuego?",
+    "respuestas": [
+      "Mariana Enríquez"
+    ]
+  },
+  {
+    "id": "sorongo-01021",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional El Palmar?",
+    "respuestas": [
+      "Entre Ríos"
+    ]
+  },
+  {
+    "id": "sorongo-01022",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Lihué Calel?",
+    "respuestas": [
+      "La Pampa"
+    ]
+  },
+  {
+    "id": "sorongo-01023",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Los Alerces?",
+    "respuestas": [
+      "Chubut"
+    ]
+  },
+  {
+    "id": "sorongo-01024",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Monte León?",
+    "respuestas": [
+      "Santa Cruz"
+    ]
+  },
+  {
+    "id": "sorongo-01025",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional El Leoncito?",
+    "respuestas": [
+      "San Juan"
+    ]
+  },
+  {
+    "id": "sorongo-01026",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Calilegua?",
+    "respuestas": [
+      "Jujuy"
+    ]
+  },
+  {
+    "id": "sorongo-01027",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Baritú?",
+    "respuestas": [
+      "Salta"
+    ]
+  },
+  {
+    "id": "sorongo-01028",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Mburucuyá?",
+    "respuestas": [
+      "Corrientes"
+    ]
+  },
+  {
+    "id": "sorongo-01029",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Copo?",
+    "respuestas": [
+      "Santiago del Estero"
+    ]
+  },
+  {
+    "id": "sorongo-01030",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Chaco?",
+    "respuestas": [
+      "Chaco"
+    ]
+  },
+  {
+    "id": "sorongo-01031",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Sierra de las Quijadas?",
+    "respuestas": [
+      "San Luis"
+    ]
+  },
+  {
+    "id": "sorongo-01032",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Laguna Blanca?",
+    "respuestas": [
+      "Neuquén"
+    ]
+  },
+  {
+    "id": "sorongo-01033",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Los Cardones?",
+    "respuestas": [
+      "Salta"
+    ]
+  },
+  {
+    "id": "sorongo-01034",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Campos del Tuyú?",
+    "respuestas": [
+      "Buenos Aires"
+    ]
+  },
+  {
+    "id": "sorongo-01035",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Traslasierra?",
+    "respuestas": [
+      "Córdoba"
+    ]
+  },
+  {
+    "id": "sorongo-01036",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Cachi?",
+    "respuestas": [
+      "Salta"
+    ]
+  },
+  {
+    "id": "sorongo-01037",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Trevelin?",
+    "respuestas": [
+      "Chubut"
+    ]
+  },
+  {
+    "id": "sorongo-01038",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Tolhuin?",
+    "respuestas": [
+      "Tierra del Fuego"
+    ]
+  },
+  {
+    "id": "sorongo-01039",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Villa Pehuenia?",
+    "respuestas": [
+      "Neuquén"
+    ]
+  },
+  {
+    "id": "sorongo-01040",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Uspallata?",
+    "respuestas": [
+      "Mendoza"
+    ]
+  },
+  {
+    "id": "sorongo-01041",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Chilecito?",
+    "respuestas": [
+      "La Rioja"
+    ]
+  },
+  {
+    "id": "sorongo-01042",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Andalgalá?",
+    "respuestas": [
+      "Catamarca"
+    ]
+  },
+  {
+    "id": "sorongo-01043",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Tafí del Valle?",
+    "respuestas": [
+      "Tucumán"
+    ]
+  },
+  {
+    "id": "sorongo-01044",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Federación?",
+    "respuestas": [
+      "Entre Ríos"
+    ]
+  },
+  {
+    "id": "sorongo-01045",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Goya?",
+    "respuestas": [
+      "Corrientes"
+    ]
+  },
+  {
+    "id": "sorongo-01046",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Apóstoles?",
+    "respuestas": [
+      "Misiones"
+    ]
+  },
+  {
+    "id": "sorongo-01047",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de General Pico?",
+    "respuestas": [
+      "La Pampa"
+    ]
+  },
+  {
+    "id": "sorongo-01048",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Puerto Deseado?",
+    "respuestas": [
+      "Santa Cruz"
+    ]
+  },
+  {
+    "id": "sorongo-01049",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Las Grutas?",
+    "respuestas": [
+      "Río Negro"
+    ]
+  },
+  {
+    "id": "sorongo-01050",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra la localidad de Merlo, al pie de las sierras de Comechingones?",
+    "respuestas": [
+      "San Luis"
+    ]
+  },
+  {
+    "id": "sorongo-01051",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué año se produjo la Revolución del Parque?",
+    "respuestas": [
+      "1890"
+    ]
+  },
+  {
+    "id": "sorongo-01052",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué año se libró la batalla de Pavón?",
+    "respuestas": [
+      "1861"
+    ]
+  },
+  {
+    "id": "sorongo-01053",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué año se libró la batalla de Cepeda que enfrentó a Mitre y Urquiza?",
+    "respuestas": [
+      "1859"
+    ]
+  },
+  {
+    "id": "sorongo-01054",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué año se produjo el Cordobazo?",
+    "respuestas": [
+      "1969"
+    ]
+  },
+  {
+    "id": "sorongo-01055",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué año se firmó el Pacto Federal original?",
+    "respuestas": [
+      "1831"
+    ]
+  },
+  {
+    "id": "sorongo-01056",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué año se produjo la Reforma Universitaria de Córdoba?",
+    "respuestas": [
+      "1918"
+    ]
+  },
+  {
+    "id": "sorongo-01057",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué año se fundó la ciudad de La Plata?",
+    "respuestas": [
+      "1882"
+    ]
+  },
+  {
+    "id": "sorongo-01058",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién fundó la ciudad de La Plata?",
+    "respuestas": [
+      "Dardo Rocha"
+    ]
+  },
+  {
+    "id": "sorongo-01059",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién fue el presidente argentino inmediatamente anterior a Hipólito Yrigoyen en 1916?",
+    "respuestas": [
+      "Victorino de la Plaza"
+    ]
+  },
+  {
+    "id": "sorongo-01060",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién sucedió a Hipólito Yrigoyen en 1922?",
+    "respuestas": [
+      "Marcelo T. de Alvear",
+      "Marcelo Torcuato de Alvear",
+      "Alvear"
+    ]
+  },
+  {
+    "id": "sorongo-01061",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién fue presidente argentino entre 1898 y 1904?",
+    "respuestas": [
+      "Julio Argentino Roca",
+      "Roca"
+    ]
+  },
+  {
+    "id": "sorongo-01062",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién fue presidente argentino entre 1874 y 1880?",
+    "respuestas": [
+      "Nicolás Avellaneda",
+      "Avellaneda"
+    ]
+  },
+  {
+    "id": "sorongo-01063",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién fue presidente argentino entre 1906 y 1910?",
+    "respuestas": [
+      "José Figueroa Alcorta",
+      "Figueroa Alcorta"
+    ]
+  },
+  {
+    "id": "sorongo-01064",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién fue presidente argentino entre 1958 y 1962?",
+    "respuestas": [
+      "Arturo Frondizi",
+      "Frondizi"
+    ]
+  },
+  {
+    "id": "sorongo-01065",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién fue presidente argentino entre 1963 y 1966?",
+    "respuestas": [
+      "Arturo Illia",
+      "Illia"
+    ]
+  },
+  {
+    "id": "sorongo-01066",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién fue presidente argentino entre 1983 y 1989?",
+    "respuestas": [
+      "Raúl Alfonsín",
+      "Alfonsín"
+    ]
+  },
+  {
+    "id": "sorongo-01067",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién esculpió Las Nereidas de Buenos Aires?",
+    "respuestas": [
+      "Lola Mora"
+    ]
+  },
+  {
+    "id": "sorongo-01068",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién pintó Sin pan y sin trabajo?",
+    "respuestas": [
+      "Ernesto de la Cárcova",
+      "De la Cárcova"
+    ]
+  },
+  {
+    "id": "sorongo-01069",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién pintó Manifestación en 1934?",
+    "respuestas": [
+      "Antonio Berni",
+      "Berni"
+    ]
+  },
+  {
+    "id": "sorongo-01070",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién creó al personaje Patoruzú?",
+    "respuestas": [
+      "Dante Quinterno"
+    ]
+  },
+  {
+    "id": "sorongo-01071",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién creó al personaje Clemente?",
+    "respuestas": [
+      "Caloi",
+      "Carlos Loiseau"
+    ]
+  },
+  {
+    "id": "sorongo-01072",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién creó al personaje Inodoro Pereyra?",
+    "respuestas": [
+      "Roberto Fontanarrosa",
+      "Fontanarrosa"
+    ]
+  },
+  {
+    "id": "sorongo-01073",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién creó al personaje Isidoro Cañones?",
+    "respuestas": [
+      "Dante Quinterno"
+    ]
+  },
+  {
+    "id": "sorongo-01074",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Stalker de 1979?",
+    "respuestas": [
+      "Andréi Tarkovski",
+      "Andrei Tarkovsky",
+      "Tarkovski"
+    ]
+  },
+  {
+    "id": "sorongo-01075",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Persona de 1966?",
+    "respuestas": [
+      "Ingmar Bergman",
+      "Bergman"
+    ]
+  },
+  {
+    "id": "sorongo-01076",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió 8½ de 1963?",
+    "respuestas": [
+      "Federico Fellini",
+      "Fellini"
+    ]
+  },
+  {
+    "id": "sorongo-01077",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Ladrón de bicicletas?",
+    "respuestas": [
+      "Vittorio De Sica",
+      "De Sica"
+    ]
+  },
+  {
+    "id": "sorongo-01078",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Los cuatrocientos golpes?",
+    "respuestas": [
+      "François Truffaut",
+      "Truffaut"
+    ]
+  },
+  {
+    "id": "sorongo-01079",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Al final de la escapada de 1960?",
+    "respuestas": [
+      "Jean-Luc Godard",
+      "Godard"
+    ]
+  },
+  {
+    "id": "sorongo-01080",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió París, Texas?",
+    "respuestas": [
+      "Wim Wenders",
+      "Wenders"
+    ]
+  },
+  {
+    "id": "sorongo-01081",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El cielo sobre Berlín?",
+    "respuestas": [
+      "Wim Wenders",
+      "Wenders"
+    ]
+  },
+  {
+    "id": "sorongo-01082",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió La conversación de 1974?",
+    "respuestas": [
+      "Francis Ford Coppola",
+      "Coppola"
+    ]
+  },
+  {
+    "id": "sorongo-01083",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El cazador de 1978?",
+    "respuestas": [
+      "Michael Cimino",
+      "Cimino"
+    ]
+  },
+  {
+    "id": "sorongo-01084",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Chinatown de 1974?",
+    "respuestas": [
+      "Roman Polanski",
+      "Polanski"
+    ]
+  },
+  {
+    "id": "sorongo-01085",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Network de 1976?",
+    "respuestas": [
+      "Sidney Lumet",
+      "Lumet"
+    ]
+  },
+  {
+    "id": "sorongo-01086",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Tarde de perros?",
+    "respuestas": [
+      "Sidney Lumet",
+      "Lumet"
+    ]
+  },
+  {
+    "id": "sorongo-01087",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El tercer hombre?",
+    "respuestas": [
+      "Carol Reed",
+      "Reed"
+    ]
+  },
+  {
+    "id": "sorongo-01088",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El apartamento de 1960?",
+    "respuestas": [
+      "Billy Wilder",
+      "Wilder"
+    ]
+  },
+  {
+    "id": "sorongo-01089",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Sunset Boulevard?",
+    "respuestas": [
+      "Billy Wilder",
+      "Wilder"
+    ]
+  },
+  {
+    "id": "sorongo-01090",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió La noche del cazador de 1955?",
+    "respuestas": [
+      "Charles Laughton",
+      "Laughton"
+    ]
+  },
+  {
+    "id": "sorongo-01091",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El tesoro de Sierra Madre?",
+    "respuestas": [
+      "John Huston",
+      "Huston"
+    ]
+  },
+  {
+    "id": "sorongo-01092",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El hombre que mató a Liberty Valance?",
+    "respuestas": [
+      "John Ford",
+      "Ford"
+    ]
+  },
+  {
+    "id": "sorongo-01093",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió La diligencia de 1939?",
+    "respuestas": [
+      "John Ford",
+      "Ford"
+    ]
+  },
+  {
+    "id": "sorongo-01094",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Río Bravo de 1959?",
+    "respuestas": [
+      "Howard Hawks",
+      "Hawks"
+    ]
+  },
+  {
+    "id": "sorongo-01095",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El salario del miedo de 1953?",
+    "respuestas": [
+      "Henri-Georges Clouzot",
+      "Clouzot"
+    ]
+  },
+  {
+    "id": "sorongo-01096",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Las diabólicas de 1955?",
+    "respuestas": [
+      "Henri-Georges Clouzot",
+      "Clouzot"
+    ]
+  },
+  {
+    "id": "sorongo-01097",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió La batalla de Argel?",
+    "respuestas": [
+      "Gillo Pontecorvo",
+      "Pontecorvo"
+    ]
+  },
+  {
+    "id": "sorongo-01098",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El conformista de 1970?",
+    "respuestas": [
+      "Bernardo Bertolucci",
+      "Bertolucci"
+    ]
+  },
+  {
+    "id": "sorongo-01099",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El gatopardo de 1963?",
+    "respuestas": [
+      "Luchino Visconti",
+      "Visconti"
+    ]
+  },
+  {
+    "id": "sorongo-01100",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Muerte en Venecia de 1971?",
+    "respuestas": [
+      "Luchino Visconti",
+      "Visconti"
+    ]
+  },
+  {
+    "id": "sorongo-01101",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El espíritu de la colmena?",
+    "respuestas": [
+      "Víctor Erice",
+      "Erice"
+    ]
+  },
+  {
+    "id": "sorongo-01102",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Cría cuervos?",
+    "respuestas": [
+      "Carlos Saura",
+      "Saura"
+    ]
+  },
+  {
+    "id": "sorongo-01103",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Viridiana?",
+    "respuestas": [
+      "Luis Buñuel",
+      "Buñuel"
+    ]
+  },
+  {
+    "id": "sorongo-01104",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El ángel exterminador?",
+    "respuestas": [
+      "Luis Buñuel",
+      "Buñuel"
+    ]
+  },
+  {
+    "id": "sorongo-01105",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Los olvidados de 1950?",
+    "respuestas": [
+      "Luis Buñuel",
+      "Buñuel"
+    ]
+  },
+  {
+    "id": "sorongo-01106",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Amores perros?",
+    "respuestas": [
+      "Alejandro González Iñárritu",
+      "Iñárritu"
+    ]
+  },
+  {
+    "id": "sorongo-01107",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Y tu mamá también?",
+    "respuestas": [
+      "Alfonso Cuarón",
+      "Cuarón"
+    ]
+  },
+  {
+    "id": "sorongo-01108",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El espinazo del diablo?",
+    "respuestas": [
+      "Guillermo del Toro",
+      "Del Toro"
+    ]
+  },
+  {
+    "id": "sorongo-01109",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió La ciénaga de 2001?",
+    "respuestas": [
+      "Lucrecia Martel",
+      "Martel"
+    ]
+  },
+  {
+    "id": "sorongo-01110",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió La niña santa?",
+    "respuestas": [
+      "Lucrecia Martel",
+      "Martel"
+    ]
+  },
+  {
+    "id": "sorongo-01111",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Zama de 2017?",
+    "respuestas": [
+      "Lucrecia Martel",
+      "Martel"
+    ]
+  },
+  {
+    "id": "sorongo-01112",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Pizza, birra, faso junto a Bruno Stagnaro?",
+    "respuestas": [
+      "Adrián Caetano",
+      "Israel Adrián Caetano",
+      "Caetano"
+    ]
+  },
+  {
+    "id": "sorongo-01113",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Un oso rojo?",
+    "respuestas": [
+      "Adrián Caetano",
+      "Caetano"
+    ]
+  },
+  {
+    "id": "sorongo-01114",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Mundo grúa?",
+    "respuestas": [
+      "Pablo Trapero",
+      "Trapero"
+    ]
+  },
+  {
+    "id": "sorongo-01115",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El clan de 2015?",
+    "respuestas": [
+      "Pablo Trapero",
+      "Trapero"
+    ]
+  },
+  {
+    "id": "sorongo-01116",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Tiempo de revancha?",
+    "respuestas": [
+      "Adolfo Aristarain",
+      "Aristarain"
+    ]
+  },
+  {
+    "id": "sorongo-01117",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Un lugar en el mundo?",
+    "respuestas": [
+      "Adolfo Aristarain",
+      "Aristarain"
+    ]
+  },
+  {
+    "id": "sorongo-01118",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Martín (Hache)?",
+    "respuestas": [
+      "Adolfo Aristarain",
+      "Aristarain"
+    ]
+  },
+  {
+    "id": "sorongo-01119",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Esperando la carroza?",
+    "respuestas": [
+      "Alejandro Doria",
+      "Doria"
+    ]
+  },
+  {
+    "id": "sorongo-01120",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Hombre mirando al sudeste?",
+    "respuestas": [
+      "Eliseo Subiela",
+      "Subiela"
+    ]
+  },
+  {
+    "id": "sorongo-01121",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El lado oscuro del corazón?",
+    "respuestas": [
+      "Eliseo Subiela",
+      "Subiela"
+    ]
+  },
+  {
+    "id": "sorongo-01122",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió La tregua de 1974?",
+    "respuestas": [
+      "Sergio Renán",
+      "Renán"
+    ]
+  },
+  {
+    "id": "sorongo-01123",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Camila de 1984?",
+    "respuestas": [
+      "María Luisa Bemberg",
+      "Bemberg"
+    ]
+  },
+  {
+    "id": "sorongo-01124",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Moebius de 1996?",
+    "respuestas": [
+      "Gustavo Mosquera",
+      "Mosquera"
+    ]
+  },
+  {
+    "id": "sorongo-01125",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Historias extraordinarias de 2008?",
+    "respuestas": [
+      "Mariano Llinás",
+      "Llinás"
+    ]
+  },
+  {
+    "id": "sorongo-01126",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió La flor de 2018?",
+    "respuestas": [
+      "Mariano Llinás",
+      "Llinás"
+    ]
+  },
+  {
+    "id": "sorongo-01127",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Argentina, 1985?",
+    "respuestas": [
+      "Santiago Mitre",
+      "Mitre"
+    ]
+  },
+  {
+    "id": "sorongo-01128",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El estudiante de 2011?",
+    "respuestas": [
+      "Santiago Mitre",
+      "Mitre"
+    ]
+  },
+  {
+    "id": "sorongo-01129",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Jake LaMotta en Toro salvaje?",
+    "respuestas": [
+      "Robert De Niro",
+      "De Niro"
+    ]
+  },
+  {
+    "id": "sorongo-01130",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Rupert Pupkin en El rey de la comedia?",
+    "respuestas": [
+      "Robert De Niro",
+      "De Niro"
+    ]
+  },
+  {
+    "id": "sorongo-01131",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Travis Bickle en Taxi Driver?",
+    "respuestas": [
+      "Robert De Niro",
+      "De Niro"
+    ]
+  },
+  {
+    "id": "sorongo-01132",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Michael Corleone?",
+    "respuestas": [
+      "Al Pacino",
+      "Pacino"
+    ]
+  },
+  {
+    "id": "sorongo-01133",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Fredo Corleone?",
+    "respuestas": [
+      "John Cazale",
+      "Cazale"
+    ]
+  },
+  {
+    "id": "sorongo-01134",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Sonny Corleone?",
+    "respuestas": [
+      "James Caan",
+      "Caan"
+    ]
+  },
+  {
+    "id": "sorongo-01135",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Tom Hagen en El padrino?",
+    "respuestas": [
+      "Robert Duvall",
+      "Duvall"
+    ]
+  },
+  {
+    "id": "sorongo-01136",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Norman Bates en Psicosis de 1960?",
+    "respuestas": [
+      "Anthony Perkins",
+      "Perkins"
+    ]
+  },
+  {
+    "id": "sorongo-01137",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Harry Lime en El tercer hombre?",
+    "respuestas": [
+      "Orson Welles",
+      "Welles"
+    ]
+  },
+  {
+    "id": "sorongo-01138",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Rick Blaine en Casablanca?",
+    "respuestas": [
+      "Humphrey Bogart",
+      "Bogart"
+    ]
+  },
+  {
+    "id": "sorongo-01139",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Ilsa Lund en Casablanca?",
+    "respuestas": [
+      "Ingrid Bergman",
+      "Bergman"
+    ]
+  },
+  {
+    "id": "sorongo-01140",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Norma Desmond en Sunset Boulevard?",
+    "respuestas": [
+      "Gloria Swanson",
+      "Swanson"
+    ]
+  },
+  {
+    "id": "sorongo-01141",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Jack Torrance en El resplandor de 1980?",
+    "respuestas": [
+      "Jack Nicholson",
+      "Nicholson"
+    ]
+  },
+  {
+    "id": "sorongo-01142",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Wendy Torrance en El resplandor de 1980?",
+    "respuestas": [
+      "Shelley Duvall",
+      "Duvall"
+    ]
+  },
+  {
+    "id": "sorongo-01143",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Randle McMurphy en Atrapado sin salida?",
+    "respuestas": [
+      "Jack Nicholson",
+      "Nicholson"
+    ]
+  },
+  {
+    "id": "sorongo-01144",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a la enfermera Ratched en Atrapado sin salida?",
+    "respuestas": [
+      "Louise Fletcher",
+      "Fletcher"
+    ]
+  },
+  {
+    "id": "sorongo-01145",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a HAL 9000 con su voz original?",
+    "respuestas": [
+      "Douglas Rain",
+      "Rain"
+    ]
+  },
+  {
+    "id": "sorongo-01146",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Alex DeLarge en La naranja mecánica?",
+    "respuestas": [
+      "Malcolm McDowell",
+      "McDowell"
+    ]
+  },
+  {
+    "id": "sorongo-01147",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Barry Lyndon en la película de Kubrick?",
+    "respuestas": [
+      "Ryan O'Neal",
+      "Ryan ONeal"
+    ]
+  },
+  {
+    "id": "sorongo-01148",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a William Somerset en Seven?",
+    "respuestas": [
+      "Morgan Freeman",
+      "Freeman"
+    ]
+  },
+  {
+    "id": "sorongo-01149",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a John Doe en Seven?",
+    "respuestas": [
+      "Kevin Spacey",
+      "Spacey"
+    ]
+  },
+  {
+    "id": "sorongo-01150",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Marge Gunderson en Fargo de 1996?",
+    "respuestas": [
+      "Frances McDormand",
+      "McDormand"
+    ]
+  },
+  {
+    "id": "sorongo-01151",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Llewelyn Moss en Sin lugar para los débiles?",
+    "respuestas": [
+      "Josh Brolin",
+      "Brolin"
+    ]
+  },
+  {
+    "id": "sorongo-01152",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Jeffrey Lebowski, el Dude?",
+    "respuestas": [
+      "Jeff Bridges",
+      "Bridges"
+    ]
+  },
+  {
+    "id": "sorongo-01153",
+    "categoria": "Cine",
+    "pregunta": "¿Quién interpretó a Walter Sobchak en El gran Lebowski?",
+    "respuestas": [
+      "John Goodman",
+      "Goodman"
+    ]
+  },
+  {
+    "id": "sorongo-01154",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Stringer Bell en The Wire?",
+    "respuestas": [
+      "Idris Elba"
+    ]
+  },
+  {
+    "id": "sorongo-01155",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Jimmy McNulty en The Wire?",
+    "respuestas": [
+      "Dominic West"
+    ]
+  },
+  {
+    "id": "sorongo-01156",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Carmela Soprano?",
+    "respuestas": [
+      "Edie Falco"
+    ]
+  },
+  {
+    "id": "sorongo-01157",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Christopher Moltisanti?",
+    "respuestas": [
+      "Michael Imperioli"
+    ]
+  },
+  {
+    "id": "sorongo-01158",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Paulie Gualtieri?",
+    "respuestas": [
+      "Tony Sirico"
+    ]
+  },
+  {
+    "id": "sorongo-01159",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Don Draper?",
+    "respuestas": [
+      "Jon Hamm"
+    ]
+  },
+  {
+    "id": "sorongo-01160",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Peggy Olson?",
+    "respuestas": [
+      "Elisabeth Moss"
+    ]
+  },
+  {
+    "id": "sorongo-01161",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Joan Holloway?",
+    "respuestas": [
+      "Christina Hendricks"
+    ]
+  },
+  {
+    "id": "sorongo-01162",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Gus Fring?",
+    "respuestas": [
+      "Giancarlo Esposito"
+    ]
+  },
+  {
+    "id": "sorongo-01163",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Mike Ehrmantraut?",
+    "respuestas": [
+      "Jonathan Banks"
+    ]
+  },
+  {
+    "id": "sorongo-01164",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Kim Wexler?",
+    "respuestas": [
+      "Rhea Seehorn"
+    ]
+  },
+  {
+    "id": "sorongo-01165",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Chuck McGill?",
+    "respuestas": [
+      "Michael McKean"
+    ]
+  },
+  {
+    "id": "sorongo-01166",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Lalo Salamanca?",
+    "respuestas": [
+      "Tony Dalton"
+    ]
+  },
+  {
+    "id": "sorongo-01167",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Rust Cohle en True Detective?",
+    "respuestas": [
+      "Matthew McConaughey"
+    ]
+  },
+  {
+    "id": "sorongo-01168",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Marty Hart en True Detective?",
+    "respuestas": [
+      "Woody Harrelson"
+    ]
+  },
+  {
+    "id": "sorongo-01169",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Dale Cooper en Twin Peaks?",
+    "respuestas": [
+      "Kyle MacLachlan"
+    ]
+  },
+  {
+    "id": "sorongo-01170",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Laura Palmer en Twin Peaks?",
+    "respuestas": [
+      "Sheryl Lee"
+    ]
+  },
+  {
+    "id": "sorongo-01171",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Fox Mulder?",
+    "respuestas": [
+      "David Duchovny"
+    ]
+  },
+  {
+    "id": "sorongo-01172",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a John Locke en Lost?",
+    "respuestas": [
+      "Terry O'Quinn",
+      "Terry OQuinn"
+    ]
+  },
+  {
+    "id": "sorongo-01173",
+    "categoria": "Series",
+    "pregunta": "¿Quién interpretó a Benjamin Linus en Lost?",
+    "respuestas": [
+      "Michael Emerson"
+    ]
+  },
+  {
+    "id": "sorongo-01174",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó La grasa de las capitales?",
+    "respuestas": [
+      "Serú Girán"
+    ]
+  },
+  {
+    "id": "sorongo-01175",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Bicicleta en 1980?",
+    "respuestas": [
+      "Serú Girán"
+    ]
+  },
+  {
+    "id": "sorongo-01176",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Peperina?",
+    "respuestas": [
+      "Serú Girán"
+    ]
+  },
+  {
+    "id": "sorongo-01177",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Películas en 1977?",
+    "respuestas": [
+      "La Máquina de Hacer Pájaros"
+    ]
+  },
+  {
+    "id": "sorongo-01178",
+    "categoria": "Música",
+    "pregunta": "¿Qué músico publicó Piano bar en 1984?",
+    "respuestas": [
+      "Charly García"
+    ]
+  },
+  {
+    "id": "sorongo-01179",
+    "categoria": "Música",
+    "pregunta": "¿Qué músico publicó Parte de la religión?",
+    "respuestas": [
+      "Charly García"
+    ]
+  },
+  {
+    "id": "sorongo-01180",
+    "categoria": "Música",
+    "pregunta": "¿Qué músico publicó Filosofía barata y zapatos de goma?",
+    "respuestas": [
+      "Charly García"
+    ]
+  },
+  {
+    "id": "sorongo-01181",
+    "categoria": "Música",
+    "pregunta": "¿Qué músico publicó Kamikaze en 1982?",
+    "respuestas": [
+      "Luis Alberto Spinetta",
+      "Spinetta"
+    ]
+  },
+  {
+    "id": "sorongo-01182",
+    "categoria": "Música",
+    "pregunta": "¿Qué músico publicó Téster de violencia?",
+    "respuestas": [
+      "Luis Alberto Spinetta",
+      "Spinetta"
+    ]
+  },
+  {
+    "id": "sorongo-01183",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó El jardín de los presentes?",
+    "respuestas": [
+      "Invisible"
+    ]
+  },
+  {
+    "id": "sorongo-01184",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Durazno sangrando?",
+    "respuestas": [
+      "Invisible"
+    ]
+  },
+  {
+    "id": "sorongo-01185",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Pescado 2?",
+    "respuestas": [
+      "Pescado Rabioso"
+    ]
+  },
+  {
+    "id": "sorongo-01186",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Signos en 1986?",
+    "respuestas": [
+      "Soda Stereo"
+    ]
+  },
+  {
+    "id": "sorongo-01187",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Doble vida?",
+    "respuestas": [
+      "Soda Stereo"
+    ]
+  },
+  {
+    "id": "sorongo-01188",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Sueño Stereo?",
+    "respuestas": [
+      "Soda Stereo"
+    ]
+  },
+  {
+    "id": "sorongo-01189",
+    "categoria": "Música",
+    "pregunta": "¿Qué músico publicó Bocanada en 1999?",
+    "respuestas": [
+      "Gustavo Cerati",
+      "Cerati"
+    ]
+  },
+  {
+    "id": "sorongo-01190",
+    "categoria": "Música",
+    "pregunta": "¿Qué músico publicó Ahí vamos?",
+    "respuestas": [
+      "Gustavo Cerati",
+      "Cerati"
+    ]
+  },
+  {
+    "id": "sorongo-01191",
+    "categoria": "Música",
+    "pregunta": "¿Qué músico publicó Fuerza natural?",
+    "respuestas": [
+      "Gustavo Cerati",
+      "Cerati"
+    ]
+  },
+  {
+    "id": "sorongo-01192",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Gulp! en 1985?",
+    "respuestas": [
+      "Patricio Rey y sus Redonditos de Ricota",
+      "Los Redondos"
+    ]
+  },
+  {
+    "id": "sorongo-01193",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Bang! Bang!... Estás liquidado?",
+    "respuestas": [
+      "Patricio Rey y sus Redonditos de Ricota",
+      "Los Redondos"
+    ]
+  },
+  {
+    "id": "sorongo-01194",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Luzbelito?",
+    "respuestas": [
+      "Patricio Rey y sus Redonditos de Ricota",
+      "Los Redondos"
+    ]
+  },
+  {
+    "id": "sorongo-01195",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Divididos por la felicidad?",
+    "respuestas": [
+      "Sumo"
+    ]
+  },
+  {
+    "id": "sorongo-01196",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Llegando los monos?",
+    "respuestas": [
+      "Sumo"
+    ]
+  },
+  {
+    "id": "sorongo-01197",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó After Chabón?",
+    "respuestas": [
+      "Sumo"
+    ]
+  },
+  {
+    "id": "sorongo-01198",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó La era de la boludez?",
+    "respuestas": [
+      "Divididos"
+    ]
+  },
+  {
+    "id": "sorongo-01199",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Acariciando lo áspero?",
+    "respuestas": [
+      "Divididos"
+    ]
+  },
+  {
+    "id": "sorongo-01200",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó El mamut?",
+    "respuestas": [
+      "Massacre"
+    ]
+  },
+  {
+    "id": "sorongo-01201",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó El león en 1992?",
+    "respuestas": [
+      "Los Fabulosos Cadillacs"
+    ]
+  },
+  {
+    "id": "sorongo-01202",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó Fabulosos Calavera?",
+    "respuestas": [
+      "Los Fabulosos Cadillacs"
+    ]
+  },
+  {
+    "id": "sorongo-01203",
+    "categoria": "Fútbol",
+    "pregunta": "¿Quién dirigió a Argentina en el Mundial de 1978?",
+    "respuestas": [
+      "César Luis Menotti",
+      "Menotti"
+    ]
+  },
+  {
+    "id": "sorongo-01204",
+    "categoria": "Fútbol",
+    "pregunta": "¿Quién dirigió a Argentina en el Mundial de 1998?",
+    "respuestas": [
+      "Daniel Passarella",
+      "Passarella"
+    ]
+  },
+  {
+    "id": "sorongo-01205",
+    "categoria": "Fútbol",
+    "pregunta": "¿Quién dirigió a Argentina en el Mundial de 2002?",
+    "respuestas": [
+      "Marcelo Bielsa",
+      "Bielsa"
+    ]
+  },
+  {
+    "id": "sorongo-01206",
+    "categoria": "Fútbol",
+    "pregunta": "¿Quién dirigió a Argentina en el Mundial de 2006?",
+    "respuestas": [
+      "José Pekerman",
+      "Pekerman"
+    ]
+  },
+  {
+    "id": "sorongo-01207",
+    "categoria": "Fútbol",
+    "pregunta": "¿Quién dirigió a Argentina en el Mundial de 2014?",
+    "respuestas": [
+      "Alejandro Sabella",
+      "Sabella"
+    ]
+  },
+  {
+    "id": "sorongo-01208",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué club ganó la Copa Libertadores de 1985?",
+    "respuestas": [
+      "Argentinos Juniors"
+    ]
+  },
+  {
+    "id": "sorongo-01209",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué club ganó la Copa Libertadores de 1994?",
+    "respuestas": [
+      "Vélez Sarsfield",
+      "Vélez"
+    ]
+  },
+  {
+    "id": "sorongo-01210",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué club ganó la Copa Libertadores de 2009?",
+    "respuestas": [
+      "Estudiantes de La Plata",
+      "Estudiantes"
+    ]
+  },
+  {
+    "id": "sorongo-01211",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué club ganó la Copa Libertadores de 2014?",
+    "respuestas": [
+      "San Lorenzo"
+    ]
+  },
+  {
+    "id": "sorongo-01212",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué club ganó la Copa Libertadores de 1977?",
+    "respuestas": [
+      "Boca Juniors",
+      "Boca"
+    ]
+  },
+  {
+    "id": "sorongo-01213",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué club ganó la Copa Libertadores de 1986?",
+    "respuestas": [
+      "River Plate",
+      "River"
+    ]
+  },
+  {
+    "id": "sorongo-01214",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué club ganó la Copa Libertadores de 1996?",
+    "respuestas": [
+      "River Plate",
+      "River"
+    ]
+  },
+  {
+    "id": "sorongo-01215",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué selección ganó el Mundial de 1954?",
+    "respuestas": [
+      "Alemania Occidental",
+      "Alemania Federal",
+      "Alemania"
+    ]
+  },
+  {
+    "id": "sorongo-01216",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué selección ganó el Mundial de 1962?",
+    "respuestas": [
+      "Brasil"
+    ]
+  },
+  {
+    "id": "sorongo-01217",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué selección ganó el Mundial de 1966?",
+    "respuestas": [
+      "Inglaterra"
+    ]
+  },
+  {
+    "id": "sorongo-01218",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué selección ganó el Mundial de 1982?",
+    "respuestas": [
+      "Italia"
+    ]
+  },
+  {
+    "id": "sorongo-01219",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué selección ganó el Mundial de 1998?",
+    "respuestas": [
+      "Francia"
+    ]
+  },
+  {
+    "id": "sorongo-01220",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué selección ganó la Eurocopa de 2004?",
+    "respuestas": [
+      "Grecia"
+    ]
+  },
+  {
+    "id": "sorongo-01221",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué selección ganó la Eurocopa de 1976?",
+    "respuestas": [
+      "Checoslovaquia"
+    ]
+  },
+  {
+    "id": "sorongo-01222",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué selección ganó la Eurocopa de 1988?",
+    "respuestas": [
+      "Países Bajos",
+      "Holanda"
+    ]
   }
 ]
