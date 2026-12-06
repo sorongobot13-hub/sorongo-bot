@@ -1,0 +1,811 @@
+[
+  {
+    "id": "sorongo-00001",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué ciudad nació René Favaloro?",
+    "respuestas": [
+      "La Plata"
+    ]
+  },
+  {
+    "id": "sorongo-00002",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién dirigió Nueve reinas?",
+    "respuestas": [
+      "Fabián Bielinsky"
+    ]
+  },
+  {
+    "id": "sorongo-00003",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué banda publicó Oktubre en 1986?",
+    "respuestas": [
+      "Patricio Rey y sus Redonditos de Ricota",
+      "Los Redondos"
+    ]
+  },
+  {
+    "id": "sorongo-00004",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia se encuentra el Parque Nacional Talampaya?",
+    "respuestas": [
+      "La Rioja"
+    ]
+  },
+  {
+    "id": "sorongo-00005",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué escritor argentino publicó Ficciones en 1944?",
+    "respuestas": [
+      "Jorge Luis Borges",
+      "Borges"
+    ]
+  },
+  {
+    "id": "sorongo-00006",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Operación Masacre?",
+    "respuestas": [
+      "Rodolfo Walsh"
+    ]
+  },
+  {
+    "id": "sorongo-00007",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué provincia argentina tiene como capital a Rawson?",
+    "respuestas": [
+      "Chubut"
+    ]
+  },
+  {
+    "id": "sorongo-00008",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué año se sancionó la Constitución argentina original?",
+    "respuestas": [
+      "1853"
+    ]
+  },
+  {
+    "id": "sorongo-00009",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién fue el primer presidente de la Confederación Argentina tras la Constitución de 1853?",
+    "respuestas": [
+      "Justo José de Urquiza",
+      "Urquiza"
+    ]
+  },
+  {
+    "id": "sorongo-00010",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué batalla de 1852 puso fin al gobierno de Juan Manuel de Rosas?",
+    "respuestas": [
+      "Caseros",
+      "Batalla de Caseros"
+    ]
+  },
+  {
+    "id": "sorongo-00011",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué escritor creó a Martín Fierro?",
+    "respuestas": [
+      "José Hernández"
+    ]
+  },
+  {
+    "id": "sorongo-00012",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué artista creó el personaje de Mafalda?",
+    "respuestas": [
+      "Quino",
+      "Joaquín Salvador Lavado"
+    ]
+  },
+  {
+    "id": "sorongo-00013",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué río separa las ciudades de Paraná y Santa Fe?",
+    "respuestas": [
+      "Paraná",
+      "Río Paraná"
+    ]
+  },
+  {
+    "id": "sorongo-00014",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia está el cerro Aconcagua?",
+    "respuestas": [
+      "Mendoza"
+    ]
+  },
+  {
+    "id": "sorongo-00015",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién escribió Sobre héroes y tumbas?",
+    "respuestas": [
+      "Ernesto Sabato",
+      "Ernesto Sábato",
+      "Sabato"
+    ]
+  },
+  {
+    "id": "sorongo-00016",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué científico argentino recibió el Nobel de Química en 1970?",
+    "respuestas": [
+      "Luis Federico Leloir",
+      "Luis Leloir",
+      "Leloir"
+    ]
+  },
+  {
+    "id": "sorongo-00017",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué médico argentino recibió el Nobel de Fisiología o Medicina en 1947?",
+    "respuestas": [
+      "Bernardo Houssay",
+      "Houssay"
+    ]
+  },
+  {
+    "id": "sorongo-00018",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién dirigió La historia oficial?",
+    "respuestas": [
+      "Luis Puenzo",
+      "Puenzo"
+    ]
+  },
+  {
+    "id": "sorongo-00019",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué provincia está la Quebrada de Humahuaca?",
+    "respuestas": [
+      "Jujuy"
+    ]
+  },
+  {
+    "id": "sorongo-00020",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué escritor argentino publicó Rayuela?",
+    "respuestas": [
+      "Julio Cortázar",
+      "Cortázar"
+    ]
+  },
+  {
+    "id": "sorongo-00021",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué presidente argentino promulgó la ley Sáenz Peña?",
+    "respuestas": [
+      "Roque Sáenz Peña",
+      "Sáenz Peña"
+    ]
+  },
+  {
+    "id": "sorongo-00022",
+    "categoria": "Argentina",
+    "pregunta": "¿En qué año ocurrió la Vuelta de Obligado?",
+    "respuestas": [
+      "1845"
+    ]
+  },
+  {
+    "id": "sorongo-00023",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué provincia tiene como capital a Viedma?",
+    "respuestas": [
+      "Río Negro"
+    ]
+  },
+  {
+    "id": "sorongo-00024",
+    "categoria": "Argentina",
+    "pregunta": "¿Quién compuso Adiós Nonino?",
+    "respuestas": [
+      "Astor Piazzolla",
+      "Piazzolla"
+    ]
+  },
+  {
+    "id": "sorongo-00025",
+    "categoria": "Argentina",
+    "pregunta": "¿Qué pintor argentino es célebre por sus escenas portuarias de La Boca?",
+    "respuestas": [
+      "Benito Quinquela Martín",
+      "Quinquela Martín"
+    ]
+  },
+  {
+    "id": "sorongo-00026",
+    "categoria": "Cine",
+    "pregunta": "¿Cómo se llama la computadora de la Nostromo en Alien?",
+    "respuestas": [
+      "Mother",
+      "Madre",
+      "MU-TH-UR 6000",
+      "MUTHUR"
+    ]
+  },
+  {
+    "id": "sorongo-00027",
+    "categoria": "Cine",
+    "pregunta": "¿Quién compuso la música de El bueno, el malo y el feo?",
+    "respuestas": [
+      "Ennio Morricone",
+      "Morricone"
+    ]
+  },
+  {
+    "id": "sorongo-00028",
+    "categoria": "Cine",
+    "pregunta": "¿En qué película aparece Keyser Söze?",
+    "respuestas": [
+      "The Usual Suspects",
+      "Los sospechosos de siempre",
+      "Sospechosos habituales"
+    ]
+  },
+  {
+    "id": "sorongo-00029",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El laberinto del fauno?",
+    "respuestas": [
+      "Guillermo del Toro",
+      "Del Toro"
+    ]
+  },
+  {
+    "id": "sorongo-00030",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Rashomon?",
+    "respuestas": [
+      "Akira Kurosawa",
+      "Kurosawa"
+    ]
+  },
+  {
+    "id": "sorongo-00031",
+    "categoria": "Cine",
+    "pregunta": "¿Qué actor interpretó a Hans Landa en Bastardos sin gloria?",
+    "respuestas": [
+      "Christoph Waltz",
+      "Waltz"
+    ]
+  },
+  {
+    "id": "sorongo-00032",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Cinema Paradiso?",
+    "respuestas": [
+      "Giuseppe Tornatore",
+      "Tornatore"
+    ]
+  },
+  {
+    "id": "sorongo-00033",
+    "categoria": "Cine",
+    "pregunta": "¿Qué actor interpretó a Roy Batty en Blade Runner?",
+    "respuestas": [
+      "Rutger Hauer"
+    ]
+  },
+  {
+    "id": "sorongo-00034",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió la película Memento?",
+    "respuestas": [
+      "Christopher Nolan",
+      "Nolan"
+    ]
+  },
+  {
+    "id": "sorongo-00035",
+    "categoria": "Cine",
+    "pregunta": "¿Qué actor interpretó a Salieri en Amadeus de 1984?",
+    "respuestas": [
+      "F. Murray Abraham",
+      "Murray Abraham"
+    ]
+  },
+  {
+    "id": "sorongo-00036",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El secreto de sus ojos de 2009?",
+    "respuestas": [
+      "Juan José Campanella",
+      "Campanella"
+    ]
+  },
+  {
+    "id": "sorongo-00037",
+    "categoria": "Cine",
+    "pregunta": "¿Qué actriz interpretó a la teniente Ripley en Alien?",
+    "respuestas": [
+      "Sigourney Weaver"
+    ]
+  },
+  {
+    "id": "sorongo-00038",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Oldboy de 2003?",
+    "respuestas": [
+      "Park Chan-wook",
+      "Park Chan Wook"
+    ]
+  },
+  {
+    "id": "sorongo-00039",
+    "categoria": "Cine",
+    "pregunta": "¿Qué actor interpretó a Daniel Plainview en Petróleo sangriento?",
+    "respuestas": [
+      "Daniel Day-Lewis",
+      "Daniel Day Lewis"
+    ]
+  },
+  {
+    "id": "sorongo-00040",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El séptimo sello?",
+    "respuestas": [
+      "Ingmar Bergman",
+      "Bergman"
+    ]
+  },
+  {
+    "id": "sorongo-00041",
+    "categoria": "Cine",
+    "pregunta": "¿Qué actor interpretó a Anton Chigurh en Sin lugar para los débiles?",
+    "respuestas": [
+      "Javier Bardem",
+      "Bardem"
+    ]
+  },
+  {
+    "id": "sorongo-00042",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió Los siete samuráis?",
+    "respuestas": [
+      "Akira Kurosawa",
+      "Kurosawa"
+    ]
+  },
+  {
+    "id": "sorongo-00043",
+    "categoria": "Cine",
+    "pregunta": "¿Qué actriz interpretó a Clarice Starling en El silencio de los inocentes?",
+    "respuestas": [
+      "Jodie Foster"
+    ]
+  },
+  {
+    "id": "sorongo-00044",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió La naranja mecánica?",
+    "respuestas": [
+      "Stanley Kubrick",
+      "Kubrick"
+    ]
+  },
+  {
+    "id": "sorongo-00045",
+    "categoria": "Cine",
+    "pregunta": "¿Qué actor interpretó al coronel Kurtz en Apocalypse Now?",
+    "respuestas": [
+      "Marlon Brando",
+      "Brando"
+    ]
+  },
+  {
+    "id": "sorongo-00046",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió El gran hotel Budapest?",
+    "respuestas": [
+      "Wes Anderson"
+    ]
+  },
+  {
+    "id": "sorongo-00047",
+    "categoria": "Cine",
+    "pregunta": "¿Qué actor interpretó a Maximus en Gladiador de 2000?",
+    "respuestas": [
+      "Russell Crowe"
+    ]
+  },
+  {
+    "id": "sorongo-00048",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió la película argentina Relatos salvajes?",
+    "respuestas": [
+      "Damián Szifron",
+      "Szifron"
+    ]
+  },
+  {
+    "id": "sorongo-00049",
+    "categoria": "Cine",
+    "pregunta": "¿Qué director realizó la película argentina El aura?",
+    "respuestas": [
+      "Fabián Bielinsky",
+      "Bielinsky"
+    ]
+  },
+  {
+    "id": "sorongo-00050",
+    "categoria": "Cine",
+    "pregunta": "¿Quién dirigió la película brasileña Ciudad de Dios junto con Kátia Lund?",
+    "respuestas": [
+      "Fernando Meirelles",
+      "Meirelles"
+    ]
+  },
+  {
+    "id": "sorongo-00051",
+    "categoria": "Series",
+    "pregunta": "¿Cómo se llama el abogado protagonista de Better Call Saul antes de adoptar su alias?",
+    "respuestas": [
+      "Jimmy McGill",
+      "James McGill"
+    ]
+  },
+  {
+    "id": "sorongo-00052",
+    "categoria": "Series",
+    "pregunta": "¿Qué actor interpretó a Omar Little en The Wire?",
+    "respuestas": [
+      "Michael K. Williams",
+      "Michael K Williams"
+    ]
+  },
+  {
+    "id": "sorongo-00053",
+    "categoria": "Series",
+    "pregunta": "¿Cómo se llama la agencia publicitaria inicial de Mad Men?",
+    "respuestas": [
+      "Sterling Cooper"
+    ]
+  },
+  {
+    "id": "sorongo-00054",
+    "categoria": "Series",
+    "pregunta": "¿Qué actor interpretó a Tony Soprano?",
+    "respuestas": [
+      "James Gandolfini",
+      "Gandolfini"
+    ]
+  },
+  {
+    "id": "sorongo-00055",
+    "categoria": "Series",
+    "pregunta": "¿Cómo se llama el continente donde está Desembarco del Rey en Game of Thrones?",
+    "respuestas": [
+      "Poniente",
+      "Westeros"
+    ]
+  },
+  {
+    "id": "sorongo-00056",
+    "categoria": "Series",
+    "pregunta": "¿Qué actriz interpretó a Dana Scully en Los expedientes secretos X?",
+    "respuestas": [
+      "Gillian Anderson"
+    ]
+  },
+  {
+    "id": "sorongo-00057",
+    "categoria": "Series",
+    "pregunta": "¿Cómo se llama el pueblo de la serie Dark?",
+    "respuestas": [
+      "Winden"
+    ]
+  },
+  {
+    "id": "sorongo-00058",
+    "categoria": "Series",
+    "pregunta": "¿Qué actor interpretó a Frank Underwood en House of Cards?",
+    "respuestas": [
+      "Kevin Spacey"
+    ]
+  },
+  {
+    "id": "sorongo-00059",
+    "categoria": "Fútbol",
+    "pregunta": "¿Quién fue el máximo goleador del Mundial de 1978?",
+    "respuestas": [
+      "Mario Kempes",
+      "Kempes"
+    ]
+  },
+  {
+    "id": "sorongo-00060",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué club argentino ganó la Libertadores de 1964?",
+    "respuestas": [
+      "Independiente"
+    ]
+  },
+  {
+    "id": "sorongo-00061",
+    "categoria": "Fútbol",
+    "pregunta": "¿Quién dirigió a Argentina en el Mundial de 1986?",
+    "respuestas": [
+      "Carlos Bilardo",
+      "Bilardo"
+    ]
+  },
+  {
+    "id": "sorongo-00062",
+    "categoria": "Fútbol",
+    "pregunta": "¿En qué año ganó Racing su primera Copa Libertadores?",
+    "respuestas": [
+      "1967"
+    ]
+  },
+  {
+    "id": "sorongo-00063",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué club argentino ganó la Copa Libertadores de 1968?",
+    "respuestas": [
+      "Estudiantes de La Plata",
+      "Estudiantes"
+    ]
+  },
+  {
+    "id": "sorongo-00064",
+    "categoria": "Fútbol",
+    "pregunta": "¿Quién convirtió el gol argentino en la final del Mundial de 1990?",
+    "respuestas": [
+      "Nadie",
+      "Ninguno",
+      "Ningún jugador",
+      "Argentina no convirtió"
+    ]
+  },
+  {
+    "id": "sorongo-00065",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué selección ganó la Eurocopa de 1992?",
+    "respuestas": [
+      "Dinamarca"
+    ]
+  },
+  {
+    "id": "sorongo-00066",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué arquero argentino fue titular en la final del Mundial de 1978?",
+    "respuestas": [
+      "Ubaldo Fillol",
+      "Fillol",
+      "Pato Fillol"
+    ]
+  },
+  {
+    "id": "sorongo-00067",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué selección ganó el primer Mundial de fútbol masculino?",
+    "respuestas": [
+      "Uruguay"
+    ]
+  },
+  {
+    "id": "sorongo-00068",
+    "categoria": "Fútbol",
+    "pregunta": "¿Qué club ganó la primera Copa Libertadores en 1960?",
+    "respuestas": [
+      "Peñarol"
+    ]
+  },
+  {
+    "id": "sorongo-00069",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda argentina publicó Canción animal en 1990?",
+    "respuestas": [
+      "Soda Stereo"
+    ]
+  },
+  {
+    "id": "sorongo-00070",
+    "categoria": "Música",
+    "pregunta": "¿Qué músico argentino publicó Clics modernos en 1983?",
+    "respuestas": [
+      "Charly García",
+      "Charly"
+    ]
+  },
+  {
+    "id": "sorongo-00071",
+    "categoria": "Música",
+    "pregunta": "¿Qué grupo publicó Artaud en 1973 bajo su nombre?",
+    "respuestas": [
+      "Pescado Rabioso"
+    ]
+  },
+  {
+    "id": "sorongo-00072",
+    "categoria": "Música",
+    "pregunta": "¿Quién fue el cantante de Sumo?",
+    "respuestas": [
+      "Luca Prodan"
+    ]
+  },
+  {
+    "id": "sorongo-00073",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó el álbum Dynamo en 1992?",
+    "respuestas": [
+      "Soda Stereo"
+    ]
+  },
+  {
+    "id": "sorongo-00074",
+    "categoria": "Música",
+    "pregunta": "¿Qué músico publicó El amor después del amor en 1992?",
+    "respuestas": [
+      "Fito Páez"
+    ]
+  },
+  {
+    "id": "sorongo-00075",
+    "categoria": "Música",
+    "pregunta": "¿Quién compuso la ópera La flauta mágica?",
+    "respuestas": [
+      "Wolfgang Amadeus Mozart",
+      "Mozart"
+    ]
+  },
+  {
+    "id": "sorongo-00076",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó The Dark Side of the Moon?",
+    "respuestas": [
+      "Pink Floyd"
+    ]
+  },
+  {
+    "id": "sorongo-00077",
+    "categoria": "Música",
+    "pregunta": "¿Qué músico argentino lideró Los Abuelos de la Nada en los años ochenta?",
+    "respuestas": [
+      "Miguel Abuelo"
+    ]
+  },
+  {
+    "id": "sorongo-00078",
+    "categoria": "Música",
+    "pregunta": "¿Qué banda publicó La mosca y la sopa en 1991?",
+    "respuestas": [
+      "Patricio Rey y sus Redonditos de Ricota",
+      "Los Redondos"
+    ]
+  },
+  {
+    "id": "sorongo-00079",
+    "categoria": "Cultura general",
+    "pregunta": "¿Qué tratado de 1494 dividió zonas de expansión entre Castilla y Portugal?",
+    "respuestas": [
+      "Tratado de Tordesillas",
+      "Tordesillas"
+    ]
+  },
+  {
+    "id": "sorongo-00080",
+    "categoria": "Cultura general",
+    "pregunta": "¿Quién escribió El nombre de la rosa?",
+    "respuestas": [
+      "Umberto Eco"
+    ]
+  },
+  {
+    "id": "sorongo-00081",
+    "categoria": "Cultura general",
+    "pregunta": "¿Qué ciudad fue capital del Imperio bizantino?",
+    "respuestas": [
+      "Constantinopla"
+    ]
+  },
+  {
+    "id": "sorongo-00082",
+    "categoria": "Cultura general",
+    "pregunta": "¿Quién pintó Las meninas?",
+    "respuestas": [
+      "Diego Velázquez",
+      "Velázquez"
+    ]
+  },
+  {
+    "id": "sorongo-00083",
+    "categoria": "Cultura general",
+    "pregunta": "¿Qué estrecho separa Asia de América del Norte?",
+    "respuestas": [
+      "Estrecho de Bering",
+      "Bering"
+    ]
+  },
+  {
+    "id": "sorongo-00084",
+    "categoria": "Cultura general",
+    "pregunta": "¿Quién escribió La metamorfosis?",
+    "respuestas": [
+      "Franz Kafka",
+      "Kafka"
+    ]
+  },
+  {
+    "id": "sorongo-00085",
+    "categoria": "Cultura general",
+    "pregunta": "¿Qué país tiene como capital a Liubliana?",
+    "respuestas": [
+      "Eslovenia"
+    ]
+  },
+  {
+    "id": "sorongo-00086",
+    "categoria": "Cultura general",
+    "pregunta": "¿Qué civilización construyó Machu Picchu?",
+    "respuestas": [
+      "Inca",
+      "Los incas",
+      "Imperio inca"
+    ]
+  },
+  {
+    "id": "sorongo-00087",
+    "categoria": "Ciencia",
+    "pregunta": "¿Qué elemento químico tiene el símbolo W?",
+    "respuestas": [
+      "Wolframio",
+      "Tungsteno"
+    ]
+  },
+  {
+    "id": "sorongo-00088",
+    "categoria": "Ciencia",
+    "pregunta": "¿Qué científico formuló el principio de incertidumbre?",
+    "respuestas": [
+      "Werner Heisenberg",
+      "Heisenberg"
+    ]
+  },
+  {
+    "id": "sorongo-00089",
+    "categoria": "Ciencia",
+    "pregunta": "¿Qué planeta tiene como satélite a Tritón?",
+    "respuestas": [
+      "Neptuno"
+    ]
+  },
+  {
+    "id": "sorongo-00090",
+    "categoria": "Ciencia",
+    "pregunta": "¿Qué partícula tiene carga eléctrica negativa y pertenece a los leptones de primera generación?",
+    "respuestas": [
+      "Electrón"
+    ]
+  },
+  {
+    "id": "sorongo-00091",
+    "categoria": "Ciencia",
+    "pregunta": "¿Qué unidad del SI mide la inductancia?",
+    "respuestas": [
+      "Henrio",
+      "Henry",
+      "H"
+    ]
+  },
+  {
+    "id": "sorongo-00093",
+    "categoria": "Ciencia",
+    "pregunta": "¿Qué científico descubrió la penicilina en 1928?",
+    "respuestas": [
+      "Alexander Fleming",
+      "Fleming"
+    ]
+  },
+  {
+    "id": "sorongo-00094",
+    "categoria": "Ciencia",
+    "pregunta": "¿Qué luna de Saturno posee una atmósfera densa rica en nitrógeno?",
+    "respuestas": [
+      "Titán"
+    ]
+  }
+]
